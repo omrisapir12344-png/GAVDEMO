@@ -7,22 +7,26 @@
 <title>GAV Intelligence | פרויקט הגמר</title>
 <style>
 :root {
-  --ink:#102b40; --muted:#4c606e; --accent:#107a76; --accent-dark:#095e5b;
-  --line:#dce6e8; --panel:#e7f4f1; --paper:#f5f9fa;
+  --ink:#0f1230; --muted:#50536d; --accent:#6550cb; --accent-dark:#4638a5;
+  --line:#dedff0; --panel:#efeffc; --paper:#f8f9fe;
 }
 * { box-sizing:border-box; min-width:0; }
 html { scroll-padding-top:5.5rem; }
-body { margin:0; font:1.0625rem/1.65 "Segoe UI",Arial,sans-serif; background:var(--paper); color:#2c4051; overflow-wrap:anywhere; }
+body { margin:0; font:1.0625rem/1.65 "Segoe UI",Arial,sans-serif; background:var(--paper); color:#282b47; overflow-wrap:anywhere; }
 h1,h2,h3,h4,strong,dt { color:var(--ink); }
 h1,h2,h3,h4,p,figure,dd { margin:0; }
 h2 { font-size:clamp(1.65rem,3.35vw,2.1rem); line-height:1.18; }
 h3 { font-size:1.1rem; line-height:1.4; }
 a { color:var(--accent-dark); text-underline-offset:.2em; }
-:focus-visible { outline:3px solid #305cc0; outline-offset:3px; }
+:focus-visible { outline:3px solid #405fcc; outline-offset:3px; }
 .skip { position:absolute; top:-10rem; background:white; z-index:5; }
 .skip:focus { top:.5rem; }
 .wrap,.story { width:min(100% - 8vw,980px); margin:auto; }
-.top { border-bottom:1px solid var(--line); }
+.top { background:white; border-bottom:1px solid var(--line); }
+.top::after { content:""; display:block; height:3px; background:linear-gradient(90deg,#3298e5,#635bf0 48%,#a452e8 74%,#d655a4); }
+.flow + .flow li { background:#edf3ff; }
+.flow + .flow li:not(:last-child)::after { border-color:#4768d3; }
+nav a:hover, .asset a:hover { color:var(--accent); }
 .top .wrap,.wordmark,nav,.actions,.byline,.identity,.font-controls:not([hidden]) { display:flex; align-items:center; flex-wrap:wrap; gap:.5rem; }
 .top .wrap { justify-content:space-between; padding-block:.65rem; }
 .wordmark,.identity { direction:ltr; font-weight:700; }
@@ -98,11 +102,11 @@ footer { padding:1.3rem 0; border-top:1px solid var(--line); font-size:.93rem; }
 }
 .architecture-asset .system-diagram { display:grid; place-items:stretch; aspect-ratio:auto; gap:.38rem; margin:0 0 .65rem; padding:.36rem; background:white; border:1px solid var(--line); border-radius:.6rem; }
 .system-flow { display:grid; gap:.35rem; padding:.35rem; background:var(--panel); border-radius:.42rem; }
-.system-flow + .system-flow { background:#edf1f7; }
+.system-flow + .system-flow { background:#edf3ff; }
 .system-flow .system-flow-title { margin:0; color:var(--accent-dark); font-size:.78rem; font-weight:700; }
 .system-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.72rem; list-style:none; padding:0; margin:0; align-items:stretch; }
 .system-steps li { position:relative; display:flex; flex-direction:column; justify-content:center; gap:.14rem; padding:.38rem .26rem; min-width:0; text-align:center; overflow-wrap:anywhere; background:white; border:1px solid var(--line); border-radius:.34rem; font-size:.73rem; line-height:1.3; }
-.system-steps li:not(:last-child)::after { content:""; position:absolute; inset-inline-start:calc(100% + .14rem); top:50%; width:.31rem; height:.31rem; transform:translateY(-50%) rotate(45deg); border-left:1px solid #82768f; border-bottom:1px solid #82768f; }
+.system-steps li:not(:last-child)::after { content:""; position:absolute; inset-inline-start:calc(100% + .14rem); top:50%; width:.31rem; height:.31rem; transform:translateY(-50%) rotate(45deg); border-left:1px solid #776ba3; border-bottom:1px solid #776ba3; }
 .system-steps li span { color:var(--muted); }
 @media (max-width:360px) { .system-steps { gap:.5rem; } .system-steps li:not(:last-child)::after { inset-inline-start:calc(100% + .09rem); width:.23rem; height:.23rem; } }
 </style>
